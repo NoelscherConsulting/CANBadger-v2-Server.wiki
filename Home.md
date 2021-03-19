@@ -8,7 +8,7 @@ For a quick start, check out the [getting started](Starting) page.
 
 ## Firmware
 
-If you want to learn about the CANBadger Firmware, head to the respective [repository](TODO) and its [wiki](https://bitbucket.org/noelscherconsulting/cb_v2_public/wiki/Home).
+If you want to learn about the CANBadger Firmware, head to the respective [repository](https://github.com/NoelscherConsulting/CANBadger-v2-Firmware/) and its [wiki](https://github.com/NoelscherConsulting/CANBadger-v2-Firmware/wiki).
 
 ## Explore
 
